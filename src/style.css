@@ -108,6 +108,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* one game */
 .game-head { margin-top: -5rem; }
 .game-head .cover { height: clamp(300px, 56vw, 560px); position: relative; }
+.game-head .cover .whole { object-fit: contain; aspect-ratio: 16 / 10; width: auto; max-width: 100%; margin-inline: auto; -webkit-mask-image: linear-gradient(90deg, #0000, #000 18% 82%, #0000); mask-image: linear-gradient(90deg, #0000, #000 18% 82%, #0000); }
 .game-head .cover::after { content: ""; position: absolute; inset: 0; width: 100%; height: 100%; background: linear-gradient(#0b1236cc, #0b123600 9rem 60%, var(--deep)); }
 .game { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 2.5rem clamp(2rem, 6vw, 5rem); padding-block: 1.5rem clamp(3rem, 7vw, 6rem); }
 .kind { color: var(--violet); font-weight: 600; margin-bottom: .4rem; }

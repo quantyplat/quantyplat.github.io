@@ -28,7 +28,7 @@ Open its file in `content/games/`. An empty value (`""`) means "not ready", and 
 - **Screenshots:** put the files in `public/media/<game>/`, then list them:
   `"screenshots": [{ "file": "level-1.jpg", "alt": "Otto on a rocky planet", "caption": "" }]`
   The `alt` text describes the picture for people who cannot see it.
-- **Cover:** set `"cover": { "image": "cover.jpg", "alt": "..." }`. It replaces the drawing.
+- **Cover:** set `"cover": { "image": "cover.jpg", "alt": "..." }`. It replaces the drawing. Add `"fit": "whole"` when the top of the game’s page must show all of it, as with a logo.
 - **Trailer:** set `"file"` to an MP4 in the same folder, or `"youtube"` to the video's ID (the part after `v=`). Add a `"poster"` picture for either.
 - **App Store and GitHub:** paste the full links into `"appStore"` and `"github"`.
 - **Release day:** change `"status"` to `"released"`. The privacy policy must be confirmed first.

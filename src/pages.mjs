@@ -72,7 +72,7 @@ ${scripts ? `<script src="${to(scripts)}" defer></script>\n` : ''}</body>
 
   const media = (g, file) => `media/${g.slug}/${file}`;
   const cover = (g, to) => (g.cover?.image
-    ? `<img src="${to(media(g, g.cover.image))}" alt="${esc(g.cover.alt)}" loading="lazy" decoding="async">`
+    ? `<img${g.cover.fit === 'whole' ? ' class="whole"' : ''} src="${to(media(g, g.cover.image))}" alt="${esc(g.cover.alt)}" loading="lazy" decoding="async">`
     : art[g.cover?.art] ?? '');
 
   const card = (g, to) => `<li class="card">

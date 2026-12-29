@@ -11,7 +11,7 @@
   "platforms": ["iOS", "macOS", "Windows"],
   "price": "Free",
   "nonCommercial": true,
-  "cover": { "art": "saucer", "image": "", "alt": "" },
+  "cover": { "art": "saucer", "image": "cover.jpg", "fit": "whole", "alt": "The Otto Matic 2 logo: a planet shaped like a 2, with a ring and Otto’s rocket" },
   "trailer": { "youtube": "", "file": "", "poster": "", "captions": "", "title": "" },
   "screenshots": [],
   "appStore": { "ios": "", "macos": "" },

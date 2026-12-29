@@ -23,7 +23,7 @@
     { "role": "Art and game design", "names": "Duncan Knarr" },
     { "role": "Music", "names": "Aleksander Dimitrijevic" },
     { "role": "Modern port", "names": "Iliyas Jorio", "url": "https://github.com/jorio/OttoMatic", "linkText": "Otto Matic port on GitHub" },
-    { "role": "Otto Matic 2", "names": "Quantum Platypus Games" }
+    { "role": "Otto Matic 2", "names": "Giambattista Albora" }
   ],
   "creditsNote": "Otto Matic 2 exists because of the original development team’s work, and because the modern port keeps their game running today.",
   "licence": {

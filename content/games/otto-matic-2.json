@@ -9,7 +9,7 @@
     "It is made by a fan, for fans. The game will be completely free on iOS, macOS and Windows, with its source code available on GitHub."
   ],
   "platforms": ["iOS", "macOS", "Windows"],
-  "price": "Free",
+  "price": "",
   "nonCommercial": true,
   "cover": { "art": "saucer", "image": "cover.jpg", "fit": "whole", "alt": "The Otto Matic 2 logo: a planet shaped like a 2, with a ring and Otto’s rocket" },
   "trailer": { "youtube": "", "file": "", "poster": "", "captions": "", "title": "" },

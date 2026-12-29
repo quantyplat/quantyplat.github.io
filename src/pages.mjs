@@ -136,7 +136,7 @@ ${scripts ? `<script src="${to(scripts)}" defer></script>\n` : ''}</body>
   const section = (title, html, id = '') => (html ? `<section${id ? ` id="${id}"` : ''}><h2>${title}</h2>\n${html}\n</section>\n` : '');
 
   function gamePage(g) {
-    const facts = [['Status', statusText[g.status]], ['Platforms', g.platforms?.join(', ')],
+    const facts = [['Status', g.statusOnPage === false ? '' : statusText[g.status]], ['Platforms', g.platforms?.join(', ')],
       [g.status === 'released' || g.price === 'Free' ? 'Price' : 'Planned price', g.price], ['Licence', g.licence?.name]].filter(([, v]) => v);
 
     const trailer = (to) => {

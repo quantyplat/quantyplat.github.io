@@ -1,0 +1,10 @@
+<symbol id="mark" viewBox="6 8 182 182">
+  <clipPath id="mark-tail"><path d="M0-40C-15-38-26-10-25 9-23 30-11 38 0 38S23 30 25 9C26-10 15-38 0-40z"/></clipPath>
+  <circle cx="94" cy="96" r="60" fill="none" stroke="#8a73f0" stroke-width="42"/>
+  <g transform="translate(154 156) rotate(-45)" clip-path="url(#mark-tail)">
+    <path fill="#5f49c4" d="M-30-45h60v90h-60z"/>
+    <path fill="none" stroke="#b3a3ff" stroke-width="4" d="m-40-22 60 70M-26-36l60 70M-10-46l50 58M40-22l-60 70M26-36l-60 70M10-46l-50 58"/>
+  </g>
+  <path fill="#4fe3d2" d="M78 42c8-8 24-8 32 0 2 14 18 20 18 36 0 13-16 18-34 18S60 91 60 78c0-16 16-22 18-36z"/>
+  <g fill="#0b1236"><circle cx="66" cy="38" r="6.500"/><circle cx="122" cy="38" r="6.500"/><circle cx="86" cy="80" r="3.200"/><circle cx="102" cy="80" r="3.200"/></g>
+</symbol>

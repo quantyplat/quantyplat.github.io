@@ -1,0 +1,47 @@
+{
+  "order": 1,
+  "title": "Otto Matic 2",
+  "kind": "Unofficial fan-made sequel",
+  "status": "in-development",
+  "summary": "A free, fan-made sequel to Otto Matic, with a new storyline and ten new levels.",
+  "description": [
+    "Otto Matic 2 is an unofficial sequel to Otto Matic, the 2001 game by Pangea Software. It has a new storyline and ten new levels, and it aims to keep the nostalgic atmosphere and spirit of the original.",
+    "It is made by a fan, for fans. The game will be completely free on iOS and macOS, with its source code available on GitHub."
+  ],
+  "platforms": ["iOS", "macOS"],
+  "price": "Free",
+  "nonCommercial": true,
+  "cover": { "art": "saucer", "image": "", "alt": "" },
+  "trailer": { "youtube": "", "file": "", "poster": "", "captions": "", "title": "" },
+  "screenshots": [],
+  "appStore": { "ios": "", "macos": "" },
+  "github": "",
+  "thanks": "Thank you to Brian Greenstone and Iliyas Jorio for giving their full support to the release of this unofficial sequel, and to the use of the code from the modern port on GitHub.",
+  "credits": [
+    { "role": "Original game", "names": "Pangea Software, Inc." },
+    { "role": "Programming and game design", "names": "Brian Greenstone" },
+    { "role": "Art and game design", "names": "Duncan Knarr" },
+    { "role": "Music", "names": "Aleksander Dimitrijevic" },
+    { "role": "Modern port", "names": "Iliyas Jorio", "url": "https://github.com/jorio/OttoMatic", "linkText": "Otto Matic port on GitHub" },
+    { "role": "Otto Matic 2", "names": "Quantum Platypus Games" }
+  ],
+  "creditsNote": "Otto Matic 2 exists because of the original development team’s work, and because the modern port keeps their game running today.",
+  "licence": {
+    "name": "CC BY-NC-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "text": [
+      "The modern port of Otto Matic was released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence, with permission from Pangea Software, Inc. Otto Matic 2 is adapted from it, with a new storyline and new levels, and uses the same licence.",
+      "You may share and adapt it for non-commercial purposes, as long as you give credit, say what you changed and keep the same licence.",
+      "© 2001 Pangea Software, Inc. Otto Matic is a trademark of Pangea Software, Inc. Portions © 2021 Iliyas Jorio."
+    ]
+  },
+  "disclaimer": "This is an unofficial fan project. It is not an official Pangea Software release.",
+  "privacy": {
+    "confirmed": true,
+    "lastUpdated": "2026-12-29",
+    "sections": [
+      { "heading": "Your data", "text": ["Otto Matic 2 does not collect, store or send any data about you."] },
+      { "heading": "The App Store", "text": ["Apple handles App Store downloads and purchases under its own privacy policy."] }
+    ]
+  }
+}

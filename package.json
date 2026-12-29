@@ -1,0 +1,11 @@
+{
+  "name": "quantyplat.github.io",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node build.mjs --preview --serve",
+    "preview": "node build.mjs --preview",
+    "build": "node build.mjs"
+  }
+}

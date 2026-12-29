@@ -1,0 +1,12 @@
+<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="pa" x2="0" y2="1"><stop stop-color="#0f4a72"/><stop offset="1" stop-color="#1b8a94"/></linearGradient></defs>
+  <path fill="url(#pa)" d="M0 0h800v500H0z"/>
+  <circle cx="370" cy="220" r="190" fill="#2aa3a6" opacity=".45"/>
+  <g fill="none" stroke="#d8fff8" stroke-width="12" stroke-linecap="round"><path d="M290 226c-30-28 30-50 0-80s26-48 4-76"/><path d="M370 216c-30-32 30-56 0-90s26-54 4-86"/><path d="M450 226c-30-28 30-50 0-80s26-48 4-76"/></g>
+  <path fill="#0c2f55" d="M0 400h800v100H0z"/><path fill="#134273" d="M0 400h800v14H0z"/>
+  <path fill="#5a45b8" d="M560 300c70-8 150-34 214-40 24 0 26 30 4 36-60 14-150 26-222 34z"/>
+  <path fill="#7f68e6" d="M176 268h392c0 78-40 132-96 132H272c-56 0-96-54-96-132z"/>
+  <path fill="#6a54cf" d="M226 368c60 14 240 14 292 0-14 20-30 32-46 32H272c-16 0-32-12-46-32z"/>
+  <ellipse cx="372" cy="268" rx="204" ry="30" fill="#a592fb"/><ellipse cx="372" cy="270" rx="184" ry="22" fill="#2a2067"/>
+  <path fill="#4fe3d2" d="M192 273c30-12 60-14 90-4s60 10 90 0 60-10 90 0 60 8 90 2c-14 12-80 21-180 21s-166-9-180-19z"/>
+</svg>

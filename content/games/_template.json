@@ -1,0 +1,24 @@
+{
+  "order": 3,
+  "title": "Game title",
+  "kind": "Original game",
+  "status": "in-development",
+  "summary": "One sentence for the game card and search results.",
+  "description": ["First paragraph.", "Second paragraph."],
+  "platforms": ["iOS"],
+  "price": "",
+  "nonCommercial": false,
+  "cover": { "art": "", "image": "cover.jpg", "alt": "What the cover shows" },
+  "trailer": { "youtube": "", "file": "", "poster": "", "captions": "", "title": "" },
+  "screenshots": [
+    { "file": "shot-1.jpg", "alt": "What this screenshot shows", "caption": "" }
+  ],
+  "appStore": { "ios": "", "macos": "" },
+  "github": "",
+  "credits": [],
+  "privacy": {
+    "confirmed": false,
+    "lastUpdated": "",
+    "sections": [{ "heading": "Heading", "text": ["Paragraph."] }]
+  }
+}

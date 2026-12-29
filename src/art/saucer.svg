@@ -1,0 +1,16 @@
+<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="sa" x2="0" y2="1"><stop stop-color="#1c1f63"/><stop offset="1" stop-color="#7a4fc4"/></linearGradient>
+  <linearGradient id="sb" x2="0" y2="1"><stop stop-color="#b9fff3" stop-opacity=".75"/><stop offset="1" stop-color="#4fe3d2" stop-opacity="0"/></linearGradient></defs>
+  <path fill="url(#sa)" d="M0 0h800v500H0z"/>
+  <circle cx="640" cy="330" r="150" fill="#a07ce6"/><path fill="#8a63d6" d="M530 432a150 150 0 0 0 256-66 190 190 0 0 1-256 66z"/>
+  <path fill="none" stroke="#d3c0ff" stroke-width="7" d="M452 396c60 40 340-40 376-150"/>
+  <g fill="#e9e4ff"><circle cx="90" cy="70" r="3"/><circle cx="190" cy="150" r="2"/><circle cx="560" cy="60" r="3"/><circle cx="700" cy="110" r="2"/><circle cx="60" cy="230" r="2"/><circle cx="480" cy="40" r="2"/><circle cx="740" cy="50" r="3"/></g>
+  <path fill="#4b3a9c" d="M0 390c90-60 160-20 230-50s120-40 190 10 150 40 230 10 110-10 150 10v130H0z"/>
+  <path fill="url(#sb)" d="m280 210-100 260h320L400 210z"/>
+  <path fill="#1fa8a4" d="M262 150c4-54 36-82 78-82s74 28 78 82z"/><path fill="#8ff5e8" d="M280 142c4-38 24-58 50-62-16 14-26 34-28 62z"/>
+  <path fill="#cfd8f7" d="M170 176c20-26 90-40 170-40s150 14 170 40c-20 26-90 42-170 42s-150-16-170-42z"/>
+  <path fill="#8d9ad2" d="M170 176c40 12 100 18 170 18s130-6 170-18c-20 26-90 42-170 42s-150-16-170-42z"/>
+  <g fill="#ff8fb8"><circle cx="230" cy="172" r="8"/><circle cx="284" cy="178" r="8"/><circle cx="340" cy="180" r="8"/><circle cx="396" cy="178" r="8"/><circle cx="450" cy="172" r="8"/></g>
+  <path fill="#20245f" d="M0 440c70-30 130-24 200-6s140 14 220-4 150-26 230-6 110 4 150-8v84H0z"/>
+  <path fill="#20245f" d="M92 440c-6-40-34-46-32-72 2-18 24-18 28 0 2-34 34-34 34-4 0 28-20 34-18 76zM706 440c-2-30-20-36-18-56 2-14 18-14 20 0 2-24 26-24 26-2 0 20-16 26-16 58z"/>
+</svg>

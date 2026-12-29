@@ -154,8 +154,10 @@ ${scripts ? `<script src="${to(scripts)}" defer></script>\n` : ''}</body>
     const get = (links.length ? `<p class="buttons">${links.map(([u, t]) => `<a class="button" href="${esc(u)}">${t}</a>`).join('')}</p>` : '')
       + (g.status === 'released' ? '' : `<p>The game is not out yet. ${g.nonCommercial && !g.github ? 'Download and source code links' : 'Download links'} will appear here when it is.</p>`)
       + (missing.length ? todo(`${missing.join(' and ')}.`) : '');
+    // Credits with the same "group" are shown together under that heading.
+    const creditGroups = [...new Set((g.credits ?? []).map((c) => c.group || ''))];
     const credits = g.credits?.length
-      ? `${g.creditsNote ? `<p>${esc(g.creditsNote)}</p>` : ''}<dl class="credits">${g.credits.map((c) => `<div><dt>${esc(c.role)}</dt><dd>${esc(c.names)}${c.url ? `<br><a href="${esc(c.url)}">${esc(c.linkText || c.url)}</a>` : ''}</dd></div>`).join('')}</dl>` : '';
+      ? `${g.creditsNote ? `<p>${esc(g.creditsNote)}</p>` : ''}${creditGroups.map((name) => `${name ? `<h3>${esc(name)}</h3>` : ''}<dl class="credits">${g.credits.filter((c) => (c.group || '') === name).map((c) => `<div><dt>${esc(c.role)}</dt><dd>${esc(c.names)}${c.url ? `<br><a href="${esc(c.url)}">${esc(c.linkText || c.url)}</a>` : ''}</dd></div>`).join('')}</dl>`).join('')}` : '';
     const licence = g.licence ? `${paras(g.licence.text)}<p><a href="${esc(g.licence.url)}">Read the ${esc(g.licence.name)} licence</a></p>` : '';
 
     return {

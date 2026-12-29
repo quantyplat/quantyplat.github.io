@@ -125,6 +125,7 @@ dt { color: var(--soft); font-size: .95rem; }
 .game-body p + p, .prose p + p { margin-top: 1em; }
 .credits { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.25rem 2rem; }
 p + .credits { margin-top: 1.5rem; }
+.game-body h3:has(+ .credits) { margin: 2rem 0 1rem; }
 .credits dd { font-weight: 600; } .credits a { font-weight: 400; }
 .shots { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
 .shots img, video, .poster { border-radius: 14px; width: 100%; height: auto; background: var(--night); }

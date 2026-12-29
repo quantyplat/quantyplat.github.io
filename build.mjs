@@ -24,10 +24,11 @@ function readJson(file) {
 }
 
 const site = readJson('content/site.json');
-const games = fs.readdirSync(path.join(root, 'content/games'))
+const allGames = fs.readdirSync(path.join(root, 'content/games'))
   .filter((f) => f.endsWith('.json') && !f.startsWith('_'))
   .map((f) => ({ slug: f.replace('.json', ''), ...readJson(`content/games/${f}`) }))
   .sort((a, b) => a.order - b.order);
+const games = allGames.filter((g) => !g.hidden); // "hidden": true keeps a game off the site
 
 // ---------- content checks ----------
 const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d);
@@ -75,6 +76,7 @@ if (errors.length && !preview) {
 
 fs.rmSync(out, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: (f) => !f.endsWith('.gitkeep') });
+for (const g of allGames) if (g.hidden) fs.rmSync(path.join(out, 'media', g.slug), { recursive: true, force: true });
 fs.mkdirSync(path.join(out, 'assets'), { recursive: true });
 for (const f of ['style.css', 'pond.js']) fs.copyFileSync(path.join(root, 'src', f), path.join(out, 'assets', f));
 

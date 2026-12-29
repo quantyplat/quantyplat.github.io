@@ -1,5 +1,6 @@
 {
   "order": 3,
+  "hidden": false,
   "title": "Game title",
   "kind": "Original game",
   "status": "in-development",

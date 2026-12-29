@@ -4,7 +4,8 @@ Static site for GitHub Pages, built by `build.mjs` with no dependencies. `README
 
 ## Publishing
 
-- The site is not online yet. Every push to `main` publishes it, so work on `development`.
+- The site is online at https://quantyplat.github.io/. Every push to `main` publishes it, so work on `development`.
+- Otto Matic 2 is hidden (`"hidden": true` in its file) until its release. Remove the line to show it again.
 - Merge or push to `main` only when the owner explicitly asks to publish.
 
 ## Rules from the owner

@@ -31,6 +31,7 @@ Open its file in `content/games/`. An empty value (`""`) means "not ready", and 
 - **Cover:** set `"cover": { "image": "cover.jpg", "alt": "..." }`. It replaces the drawing. Add `"fit": "whole"` when the top of the game’s page must show all of it, as with a logo.
 - **Trailer:** set `"file"` to an MP4 in the same folder, or `"youtube"` to the video's ID (the part after `v=`). Add a `"poster"` picture for either.
 - **App Store and GitHub:** paste the full links into `"appStore"` and `"github"`.
+- **Hide or show a game:** `"hidden": true` keeps the game, its pictures and its privacy text off the site. Remove that line to show it.
 - **Release day:** change `"status"` to `"released"`. The privacy policy must be confirmed first. `"statusOnPage": false` leaves the status out of the facts on the game’s page.
 
 Keep pictures under 500 KB, about 1600 pixels wide. Pictures can hide metadata such as a name or location, so the build refuses any that do. To remove it: `exiftool -all= picture.jpg`, or export again without metadata.

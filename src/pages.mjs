@@ -173,7 +173,7 @@ ${scripts ? `<script src="${to(scripts)}" defer></script>\n` : ''}</body>
   <aside aria-label="At a glance"><dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
     <p><a href="${to('contact/')}">Get support</a>${site.privacy.show ? `<br><a href="${to(`privacy/#${g.slug}`)}">Privacy</a>` : ''}</p></aside>
   <div class="game-body">
-${section('About the game', paras(g.description) + (g.slug === 'cooking-game' && !g.screenshots?.length ? todo('the title, description and cover image.') : ''))}${section('Trailer', trailer(to))}${section('Screenshots', shots(to))}${section('Get the game', get)}${section('Thanks', g.thanks ? `<p>${esc(g.thanks)}</p>` : '')}${section('Credits', credits)}${section('Licence', licence)}  </div>
+${section('About the game', paras(g.description))}${section('Trailer', trailer(to))}${section('Screenshots', shots(to))}${section('Get the game', get)}${section('Thanks', g.thanks ? `<p>${esc(g.thanks)}</p>` : '')}${section('Credits', credits)}${section('Licence', licence)}  </div>
 </article>`,
     };
   }

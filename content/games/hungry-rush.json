@@ -1,0 +1,99 @@
+{
+  "order": 2,
+  "title": "Hungry Rush",
+  "kind": "Original game",
+  "status": "in-development",
+  "summary": "Six restaurants, a queue of hungry animals and every dish cooked by hand. No ads and no in-app purchases.",
+  "description": [
+    "Hungry Rush is a cooking game for iPhone and iPad. Animals line up at the counter, their orders pile up, and you make each dish with your fingers before their patience runs out.",
+    "There are six restaurants, all open from the start, and each one cooks in its own way. Bake pizza in a wood-fired oven, spin cotton candy at the pastry shop, roll and slice sushi, carve kebab from the spit, smash and flip burgers, and scoop ice cream before it melts.",
+    "Every restaurant has 20 days, with new ingredients and side orders along the way. After the last day comes a boss night, and winning it opens an endless mode.",
+    "Better ovens, more counter space and richer ingredients are bought with coins you earn by playing. There are no ads and no in-app purchases, and you can play without an internet connection.",
+    "The game is in English, Italian, Spanish, Portuguese, French and German."
+  ],
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "price": "€1.99",
+  "nonCommercial": false,
+  "cover": {
+    "art": "",
+    "image": "cover.jpg",
+    "fit": "whole",
+    "alt": "The Hungry Rush title above a cat, a panda, a rabbit, a fox and a bear, who are waiting at a table with a freshly baked pizza"
+  },
+  "trailer": {
+    "youtube": "w7630DvBpCs",
+    "file": "",
+    "poster": "",
+    "captions": "",
+    "title": "Hungry Rush gameplay video"
+  },
+  "screenshots": [
+    {
+      "file": "pizza.jpg",
+      "alt": "Three animals order pizza in front of a volcano, above a wood-fired oven and four pizza boards",
+      "caption": "Pizzeria"
+    },
+    {
+      "file": "pastry.jpg",
+      "alt": "The pastry shop, with cakes in the ovens, cotton candy machines and a rainbow over a fair",
+      "caption": "Pastry shop"
+    },
+    {
+      "file": "sushi.jpg",
+      "alt": "The sushi bar, with a roll on the bamboo mat, rice cookers and a mountain at sunset",
+      "caption": "Sushi bar"
+    },
+    {
+      "file": "kebab.jpg",
+      "alt": "The kebab house, with a tall spit in the middle and hot air balloons in the sky",
+      "caption": "Kebab house"
+    },
+    {
+      "file": "burger.jpg",
+      "alt": "The burger diner, with patties on the griddle and cola machines on the counter",
+      "caption": "Burger diner"
+    },
+    {
+      "file": "gelato.jpg",
+      "alt": "The ice cream shop by the sea, with six flavours and a combo that doubles the coins",
+      "caption": "Ice cream shop"
+    },
+    {
+      "file": "night.jpg",
+      "alt": "The pizzeria on its boss night, under a full moon",
+      "caption": "Boss night"
+    },
+    {
+      "file": "map.jpg",
+      "alt": "A map of an island with the six restaurants",
+      "caption": "Choose where to cook"
+    }
+  ],
+  "appStore": {
+    "ios": "",
+    "macos": ""
+  },
+  "github": "",
+  "credits": [],
+  "privacy": {
+    "confirmed": true,
+    "lastUpdated": "2026-12-29",
+    "sections": [
+      {
+        "heading": "Your data",
+        "text": [
+          "This game does not collect, store or send any data about you."
+        ]
+      },
+      {
+        "heading": "The App Store",
+        "text": [
+          "Apple handles App Store downloads and purchases under its own privacy policy."
+        ]
+      }
+    ]
+  }
+}

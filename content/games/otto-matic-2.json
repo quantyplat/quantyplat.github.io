@@ -6,16 +6,16 @@
   "summary": "A free, fan-made sequel to Otto Matic, with a new storyline and ten new levels.",
   "description": [
     "Otto Matic 2 is an unofficial sequel to Otto Matic, the 2001 game by Pangea Software. It has a new storyline and ten new levels, and it aims to keep the nostalgic atmosphere and spirit of the original.",
-    "It is made by a fan, for fans. The game will be completely free on iOS and macOS, with its source code available on GitHub."
+    "It is made by a fan, for fans. The game will be completely free on iOS, macOS and Windows, with its source code available on GitHub."
   ],
-  "platforms": ["iOS", "macOS"],
+  "platforms": ["iOS", "macOS", "Windows"],
   "price": "Free",
   "nonCommercial": true,
   "cover": { "art": "saucer", "image": "", "alt": "" },
   "trailer": { "youtube": "", "file": "", "poster": "", "captions": "", "title": "" },
   "screenshots": [],
   "appStore": { "ios": "", "macos": "" },
-  "github": "",
+  "github": "https://github.com/quantyplat/OttoMatic2",
   "thanks": "Thank you to Brian Greenstone and Iliyas Jorio for giving their full support to the release of this unofficial sequel, and to the use of the code from the modern port on GitHub.",
   "credits": [
     { "role": "Original game", "names": "Pangea Software, Inc." },

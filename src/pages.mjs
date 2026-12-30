@@ -149,9 +149,10 @@ ${scripts ? `<script src="${to(scripts)}" defer></script>\n` : ''}</body>
     const shots = (to) => (g.screenshots?.length
       ? `<ul class="shots">${g.screenshots.map((s) => `<li><figure><a href="${to(media(g, s.file))}"><img src="${to(media(g, s.file))}" alt="${esc(s.alt)}" loading="lazy" decoding="async"></a>${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ''}</figure></li>`).join('')}</ul>`
       : todo('screenshots.'));
-    const links = [[g.appStore?.ios, 'App Store for iOS'], [g.appStore?.macos, 'Mac App Store'], [g.github, 'Source code on GitHub']].filter(([u]) => u);
+    const links = [[g.download?.url, g.download?.text], [g.appStore?.ios, 'App Store for iOS'], [g.appStore?.macos, 'Mac App Store'], [g.github, 'Source code on GitHub']].filter(([u]) => u);
     const missing = [!(g.appStore?.ios || g.appStore?.macos) && 'App Store links, once the game is live', g.nonCommercial && !g.github && 'the GitHub repository link'].filter(Boolean);
     const get = (links.length ? `<p class="buttons">${links.map(([u, t]) => `<a class="button" href="${esc(u)}">${t}</a>`).join('')}</p>` : '')
+      + (g.getNote ? `<p>${esc(g.getNote)}</p>` : '')
       + (g.status === 'released' ? '' : `<p>The game is not out yet. ${g.nonCommercial && !g.github ? 'Download and source code links' : 'Download links'} will appear here when it is.</p>`)
       + (missing.length ? todo(`${missing.join(' and ')}.`) : '');
     // Credits with the same "group" are shown together under that heading.

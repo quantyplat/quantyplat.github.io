@@ -50,6 +50,7 @@ for (const g of games) {
   for (const [store, link] of Object.entries(g.appStore ?? {})) {
     if (link && !link.startsWith('https://apps.apple.com/')) errors.push(`${at}: the ${store} App Store link must start with https://apps.apple.com/`);
   }
+  if (g.download && !(g.download.url?.startsWith('https://') && g.download.text)) errors.push(`${at}: "download" needs a "url" that starts with https:// and a "text".`);
   if (g.github && !g.github.startsWith('https://github.com/')) errors.push(`${at}: "github" must start with https://github.com/`);
   if (g.privacy.confirmed && !isDate(g.privacy.lastUpdated)) errors.push(`${at}: "privacy.lastUpdated" must be a date such as 2027-01-31.`);
   if (g.privacy.confirmed && !g.privacy.sections.length) errors.push(`${at}: the privacy policy is marked confirmed but has no sections.`);

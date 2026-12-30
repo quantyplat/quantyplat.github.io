@@ -2,21 +2,23 @@
   "order": 1,
   "title": "Otto Matic 2",
   "kind": "Unofficial fan-made sequel",
-  "status": "in-development",
+  "status": "released",
   "statusOnPage": false,
   "summary": "A free, fan-made sequel to Otto Matic, with a new storyline and ten new levels.",
   "description": [
     "Otto Matic 2 is an unofficial sequel to Otto Matic, the 2001 game by Pangea Software. It has a new storyline and ten new levels, and it aims to keep the nostalgic atmosphere and spirit of the original.",
-    "It is made by a fan, for fans. The game will be completely free on iOS, macOS and Windows, with its source code available on GitHub."
+    "It is made by a fan, for fans. The game is completely free, and its source code is available on GitHub."
   ],
-  "platforms": ["iOS", "macOS", "Windows"],
+  "platforms": ["Windows", "macOS", "Linux", "iOS (coming soon)"],
   "price": "",
   "nonCommercial": true,
   "cover": { "art": "saucer", "image": "cover.jpg", "fit": "whole", "alt": "The Otto Matic 2 logo: a planet shaped like a 2, with a ring and Otto’s rocket" },
   "trailer": { "youtube": "", "file": "", "poster": "", "captions": "", "title": "" },
   "screenshots": [],
   "appStore": { "ios": "", "macos": "" },
+  "download": { "url": "https://github.com/quantyplat/OttoMatic2/releases/latest", "text": "Download from GitHub" },
   "github": "https://github.com/quantyplat/OttoMatic2",
+  "getNote": "The version on GitHub is out now, for Windows, macOS and Linux. A free version for iOS and macOS is coming soon to the App Store.",
   "thanks": "Thank you to Brian Greenstone and Iliyas Jorio for giving their full support to the release of this unofficial sequel, and to the use of the code from the modern port on GitHub.",
   "credits": [
     { "group": "Otto Matic 2", "role": "Created by", "names": "Giambattista Albora" },
